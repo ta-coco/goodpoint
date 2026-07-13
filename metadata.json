@@ -1,0 +1,6 @@
+{
+  "name": "あなたの良いところ診断",
+  "description": "自己肯定感が爆上がりする、10問の選択肢であなたの良いところを見つける診断アプリです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
